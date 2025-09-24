@@ -6,5 +6,26 @@
       "password": "Pass@123"
     }
   ],
-  "tasks": []
+  "tasks": [
+    {
+      "id": 1758429165918,
+      "title": "Task 2343",
+      "description": "add user graph in dashboard",
+      "dueDate": "2025-09-26",
+      "priority": "low",
+      "assignedTo": "abhishekdesai@gmail.com",
+      "dependsOn": null,
+      "isComplete": false
+    },
+    {
+      "id": 1758429244914,
+      "title": "Task 4421",
+      "description": "check update in task",
+      "dueDate": "2025-09-27",
+      "priority": "medium",
+      "assignedTo": "abhishekdesai@gmail.com",
+      "dependsOn": "1758429165918",
+      "isComplete": false
+    }
+  ]
 }
